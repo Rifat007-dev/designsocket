@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redirecting...</title>
+    
+    <!-- 1. The Instant Redirect (HTML Meta Tag) -->
+    <meta http-equiv="refresh" content="0; url=https://designsocket.com">
+    
+    <script>
+        // 2. The Backup Redirect (JavaScript)
+        // Runs instantly in case the browser ignores the meta tag above
+        window.location.href = "https://designsocket.com";
+    </script>
+</head>
+<body>
+    <!-- 3. The Fail-safe Link -->
+    <!-- Displays only if the user has JavaScript disabled and the meta tag fails -->
+    <p>If you are not redirected automatically, <a href="https://designsocket.com">click here to go to DesignSocket</a>.</p>
+</body>
+</html>
